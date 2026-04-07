@@ -1,0 +1,61 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#header{
+    background: linear-gradient(135deg, #c2f714, #49a95c);
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-size:  40px;
+    
+}
+
+#boxes{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#card{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#profilebox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid black;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+#proimg{
+    width: 200px;
+    height: 200px;
+    border: 1px solid gold;
+    border-radius: 50%;
+}
+
+#name{
+    font-size: 25px;
+    color: cadetblue;
+}
+#profile{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+
